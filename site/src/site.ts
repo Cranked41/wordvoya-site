@@ -18,7 +18,7 @@ export const HANDLE = '@wordvoya';
 export const X_URL = 'https://x.com/wordvoya';
 export const INSTAGRAM_URL = 'https://www.instagram.com/wordvoya/';
 /** style.css değişince artır: tarayıcı önbelleği eskisini tutmasın. */
-export const CSS_VERSION = 6;
+export const CSS_VERSION = 7;
 /** Ekran görüntüleri (img/ekran-*.webp) yenilenince artır: nginx bir hafta önbellekte tutuyor, adlar aynı kalıyor. */
 export const IMG_VERSION = 3;
 
