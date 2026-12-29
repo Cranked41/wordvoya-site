@@ -102,7 +102,7 @@ section.shots { padding: 40px 0; }
 /* Metin sayfaları (gizlilik, şartlar) */
 .doc { padding: 40px 0 56px; }
 .doc .wrap { max-width: 760px; }
-.doc h1 { color: var(--primary); font-size: 2rem; margin: 0 0 4px; }
+.doc h1 { color: var(--primary); font-size: clamp(1.5rem, 7.5vw, 2rem); overflow-wrap: break-word; margin: 0 0 4px; }
 .doc .date { color: var(--muted); margin: 0 0 20px; font-size: .95rem; }
 .doc .lead { background: var(--sea); border-radius: var(--radius); padding: 16px 20px; margin: 0 0 8px; }
 .doc h2 { font-size: 1.25rem; margin: 32px 0 8px; }
